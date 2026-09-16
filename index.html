@@ -1,0 +1,804 @@
+<!doctype html>
+<html lang="fr" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Théo DAVID — Portfolio BTS SIO SISR</title>
+<meta name="description" content="Portfolio de Théo DAVID, étudiant en BTS SIO option SISR — administration des systèmes, réseaux et supervision." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🖧</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* =========================================================
+   PORTFOLIO — Théo DAVID · BTS SIO SISR
+   ► Hébergement : dépôt davidt-design.github.io — renomme ce fichier index.html.
+   ► Place le CV à côté de ce fichier sous le nom cv-theo-david.pdf
+   ► Pour changer la couleur d'accent : modifie --primary ci-dessous.
+   ========================================================= */
+:root{
+  --primary:#be123c; --primary-600:#a10e33; --primary-soft:#fdeaef; --accent:#fb7185;
+  --ink:#0f172a; --ink-soft:#334155; --gray:#64748b; --line:#e2e8f0;
+  --bg:#f8fafc; --bg-2:#eef2f7; --card:#ffffff; --dark:#020617;
+  --font:'Poppins',system-ui,-apple-system,sans-serif;
+  --mono:'Roboto Mono',ui-monospace,monospace;
+  --radius:10px; --radius-lg:16px;
+  --shadow:0 6px 20px rgba(15,23,42,.07); --shadow-hover:0 14px 34px rgba(15,23,42,.13);
+  --maxw:1140px; --nav-h:66px;
+}
+html[data-theme="dark"]{
+  --primary:#fb7185; --primary-600:#f43f5e; --primary-soft:#2a1420; --accent:#fda4af;
+  --ink:#f1f5f9; --ink-soft:#cbd5e1; --gray:#94a3b8; --line:#233043;
+  --bg:#0b1220; --bg-2:#0f172a; --card:#111c30; --dark:#020617;
+  --shadow:0 6px 20px rgba(0,0,0,.35); --shadow-hover:0 16px 36px rgba(0,0,0,.5);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.65;-webkit-font-smoothing:antialiased;transition:background .3s,color .3s}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 1.5rem}
+section{scroll-margin-top:calc(var(--nav-h) + 12px)}
+.section{padding:5rem 0}
+.bg-alt{background:var(--bg-2)}
+.eyebrow{font-family:var(--mono);font-size:.8rem;color:var(--primary);letter-spacing:.04em;margin:0 0 .6rem;display:block}
+.sec-title{font-size:2rem;font-weight:700;letter-spacing:-.02em;margin:0 0 .6rem;line-height:1.15}
+.sec-sub{color:var(--gray);margin:0 0 2.6rem;max-width:60ch;font-size:1rem}
+.todo{font-family:var(--mono);font-size:.68rem;color:#c2790a;background:#fef3e2;border:1px solid #f6dcae;border-radius:.35rem;padding:.05rem .4rem}
+html[data-theme="dark"] .todo{background:#2b1f0a;border-color:#5a4213;color:#f0b64a}
+
+/* ===== NAV ===== */
+header{position:sticky;top:0;z-index:200;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{height:var(--nav-h);display:flex;align-items:center;justify-content:space-between}
+.brand{font-family:var(--mono);font-weight:600;font-size:1rem;display:flex;align-items:center;gap:.55rem;letter-spacing:.01em}
+.brand .badge{display:grid;place-items:center;width:30px;height:30px;border-radius:8px;background:var(--primary);color:#fff;font-size:.8rem}
+.nav-links{display:flex;gap:1.6rem;list-style:none;margin:0;padding:0;align-items:center}
+.nav-links a{font-size:.9rem;font-weight:500;color:var(--ink-soft);padding:.35rem 0;border-bottom:2px solid transparent;transition:color .15s,border-color .15s}
+.nav-links a:hover,.nav-links a.active{color:var(--primary);border-bottom-color:var(--primary)}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.icon-btn{width:38px;height:38px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font-size:.95rem;display:grid;place-items:center;transition:border-color .15s,color .15s,transform .12s}
+.icon-btn:hover{color:var(--primary);border-color:var(--primary);transform:translateY(-1px)}
+.menu-toggle{display:none}
+
+/* ===== HERO ===== */
+.hero{padding:4.5rem 0 4rem}
+.hero-grid{display:grid;grid-template-columns:1.25fr .95fr;gap:3rem;align-items:center}
+.avail{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--mono);font-size:.75rem;font-weight:500;color:#0f7a45;background:#e6f6ee;border:1px solid #bfe6cf;padding:.3rem .7rem;border-radius:999px;margin-bottom:1rem}
+.avail .dot{width:8px;height:8px;border-radius:50%;background:#16a34a;display:inline-block}
+html[data-theme="dark"] .avail{background:#0e2a1c;border-color:#1f5236;color:#4ade80}
+.hero .hi{font-family:var(--mono);color:var(--primary);font-size:1rem;margin:0 0 .8rem}
+.hero h1{font-size:3rem;line-height:1.06;letter-spacing:-.03em;margin:0 0 .5rem;font-weight:700}
+.hero .role{font-size:1.35rem;font-weight:500;color:var(--ink-soft);margin:0 0 1.3rem}
+.hero .role b{color:var(--primary);font-weight:600}
+.hero .lede{color:var(--ink-soft);max-width:52ch;margin:0 0 1.9rem;font-size:1.05rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.btn{display:inline-flex;align-items:center;gap:.55rem;padding:.75rem 1.35rem;border-radius:var(--radius);font-weight:600;font-size:.92rem;border:1.5px solid transparent;cursor:pointer;transition:transform .12s,background .18s,color .18s,border-color .18s}
+.btn-primary{background:var(--primary);color:#fff}
+.btn-primary:hover{background:var(--primary-600);transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--primary);color:var(--primary);transform:translateY(-2px)}
+.hero-social{display:flex;gap:.7rem}
+.hero-social a{width:42px;height:42px;border-radius:11px;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;color:var(--ink-soft);font-size:1.05rem;transition:transform .12s,color .18s,border-color .18s,background .18s}
+.hero-social a:hover{color:#fff;background:var(--primary);border-color:var(--primary);transform:translateY(-3px)}
+
+/* hero visual: terminal-style card grounded in the SISR world (not a stock photo) */
+.terminal{background:var(--dark);border-radius:var(--radius-lg);box-shadow:var(--shadow-hover);overflow:hidden;border:1px solid #1e293b}
+.term-bar{display:flex;align-items:center;gap:.5rem;padding:.7rem .9rem;background:#0b1424;border-bottom:1px solid #1e293b}
+.term-bar span{width:11px;height:11px;border-radius:50%}
+.term-bar .r{background:#ff5f56}.term-bar .y{background:#ffbd2e}.term-bar .g{background:#27c93f}
+.term-bar .ttl{margin-left:.5rem;font-family:var(--mono);font-size:.72rem;color:#64748b}
+.term-body{padding:1.1rem 1.2rem;font-family:var(--mono);font-size:.82rem;line-height:1.85;color:#cbd5e1}
+.term-body .c1{color:#94a3b8}
+.term-body .c2{color:#fb7185}
+.term-body .c3{color:#34d399}
+.term-body .c4{color:#60a5fa}
+.term-body .cursor{display:inline-block;width:8px;height:1.05em;background:#fb7185;vertical-align:-2px;animation:blink 1.1s steps(2) infinite}
+@keyframes blink{0%,50%{opacity:1}50.01%,100%{opacity:0}}
+
+/* ===== PROFIL ===== */
+.profile-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);box-shadow:var(--shadow);transition:transform .18s,box-shadow .18s,border-color .18s}
+.pcard{padding:1.7rem}
+.pcard h3{margin:0 0 1.1rem;font-size:1.1rem;display:flex;align-items:center;gap:.6rem}
+.pcard h3 .ic{color:var(--primary)}
+.info-list{list-style:none;margin:0;padding:0;display:grid;gap:.85rem}
+.info-list li{display:flex;align-items:center;gap:.75rem;font-size:.94rem;color:var(--ink-soft)}
+.info-list li .ic{width:20px;height:20px;color:var(--primary)}
+.info-list a:hover{color:var(--primary)}
+.interests{display:flex;flex-wrap:wrap;gap:.7rem}
+.interest{display:flex;align-items:center;gap:.5rem;background:var(--primary-soft);color:var(--primary-600);border:1px solid color-mix(in srgb,var(--primary) 22%,transparent);padding:.5rem .85rem;border-radius:999px;font-size:.85rem;font-weight:500}
+html[data-theme="dark"] .interest{color:var(--accent)}
+
+/* ===== TIMELINE ===== */
+.timeline{position:relative;margin-left:.4rem}
+.timeline::before{content:'';position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl-item{position:relative;padding-left:2.2rem;margin-bottom:2rem}
+.tl-item:last-child{margin-bottom:0}
+.tl-dot{position:absolute;left:0;top:5px;width:16px;height:16px;border-radius:50%;background:var(--primary);border:3px solid var(--bg);box-shadow:0 0 0 2px var(--primary)}
+.tl-date{font-family:var(--mono);font-size:.78rem;color:var(--primary);font-weight:500;margin-bottom:.3rem}
+.tl-card{padding:1.3rem 1.5rem}
+.tl-card h3{margin:0;font-size:1.12rem}
+.tl-sub{color:var(--gray);font-size:.88rem;margin:.15rem 0 .7rem;font-weight:500}
+.tl-card p{margin:0 0 .8rem;color:var(--ink-soft);font-size:.93rem}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem}
+.mini-tag{font-family:var(--mono);font-size:.72rem;background:var(--bg-2);border:1px solid var(--line);color:var(--ink-soft);padding:.2rem .55rem;border-radius:.35rem}
+.role-pill{display:inline-block;font-family:var(--mono);font-size:.72rem;font-weight:600;color:var(--primary-600);background:var(--primary-soft);border:1px solid color-mix(in srgb,var(--primary) 22%,transparent);padding:.15rem .55rem;border-radius:.35rem;margin-bottom:.5rem}
+html[data-theme="dark"] .role-pill{color:var(--accent)}
+
+/* ===== COMPETENCES ===== */
+.skill-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.3rem}
+.skill-cat{padding:1.6rem}
+.skill-cat h3{margin:0 0 1.1rem;font-size:1.02rem;display:flex;align-items:center;gap:.6rem}
+.skill-cat h3 .ic{color:var(--primary);width:22px;height:22px}
+.skill-tags{display:flex;flex-wrap:wrap;gap:.55rem}
+.stag{display:inline-flex;align-items:center;gap:.45rem;font-size:.83rem;font-weight:500;background:var(--bg-2);border:1px solid var(--line);color:var(--ink-soft);padding:.4rem .75rem;border-radius:999px;transition:transform .12s,color .15s,border-color .15s}
+.stag:hover{color:var(--primary);border-color:var(--primary);transform:translateY(-2px)}
+.stag .ic{color:var(--primary);font-size:.9rem}
+
+/* ===== DOCUMENTS DE PREUVE ===== */
+.proof-h{margin:2.6rem 0 1.1rem;font-size:1.15rem;display:flex;align-items:center;gap:.6rem}
+.proof-h .ic{color:var(--primary)}
+.proof-doc{padding:1.4rem 1.5rem}
+.pd-head{display:flex;gap:.9rem;align-items:flex-start;margin-bottom:1rem}
+.pd-head > .ic{font-size:1.4rem;color:var(--primary);margin-top:.15rem}
+.pd-head h4{margin:0 0 .2rem;font-size:1.02rem}
+.pd-head span{color:var(--gray);font-size:.85rem}
+.pd-links{display:flex;flex-wrap:wrap;gap:.5rem;border-top:1px solid var(--line);padding-top:.9rem}
+.pd-links a{display:inline-flex;align-items:center;gap:.4rem;font-size:.82rem;font-weight:500;color:var(--primary-600);background:var(--primary-soft);border:1px solid color-mix(in srgb,var(--primary) 20%,transparent);padding:.35rem .7rem;border-radius:999px;transition:background .15s,color .15s}
+
+.pd-links a:hover{background:var(--primary);color:#fff}
+html[data-theme="dark"] .pd-links a{color:var(--accent)}
+html[data-theme="dark"] .pd-links a:hover{color:#0b1220}
+.proof-note{margin:1.1rem 0 0;font-size:.85rem;color:var(--gray)}
+
+/* ===== GRID CARDS (certifs, projets, veille) ===== */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.4rem}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:color-mix(in srgb,var(--primary) 35%,var(--line))}
+.info-card{padding:1.6rem;display:flex;flex-direction:column;gap:.7rem;height:100%}
+.chip-top{display:inline-flex;align-items:center;gap:.45rem;font-family:var(--mono);font-size:.72rem;color:var(--primary);font-weight:500}
+.info-card h3{margin:.1rem 0 0;font-size:1.08rem}
+.info-card p{margin:0;color:var(--ink-soft);font-size:.9rem;flex-grow:1}
+.card-link{align-self:flex-start;display:inline-flex;align-items:center;gap:.4rem;color:var(--primary);font-weight:600;font-size:.87rem;margin-top:.3rem}
+.card-link:hover{gap:.65rem}
+.status-pill{font-family:var(--mono);font-size:.68rem;font-weight:600;padding:.15rem .5rem;border-radius:.35rem;background:#e6f6ee;color:#0f7a45;border:1px solid #bfe6cf}
+html[data-theme="dark"] .status-pill{background:#0e2a1c;color:#4ade80;border-color:#1f5236}
+
+/* ===== PROJETS (with visual header) ===== */
+.proj-card{overflow:hidden;display:flex;flex-direction:column;height:100%}
+.proj-visual{height:150px;display:grid;place-items:center;position:relative;background:linear-gradient(135deg,var(--primary),#7f1d3a);color:#fff}
+.proj-card:nth-child(2) .proj-visual{background:linear-gradient(135deg,#0f766e,#0f172a)}
+.proj-card:nth-child(3) .proj-visual{background:linear-gradient(135deg,#4338ca,#0f172a)}
+.proj-card:nth-child(4) .proj-visual{background:linear-gradient(135deg,#b45309,#7c2d12)}
+.proj-card:nth-child(5) .proj-visual{background:linear-gradient(135deg,#0369a1,#0f172a)}
+.proj-visual svg{width:100%;height:100%;display:block;padding:12px}
+.proj-visual i{font-size:2.6rem;opacity:.95}
+.proj-visual .ap{position:absolute;top:.7rem;right:.8rem;font-family:var(--mono);font-size:.68rem;background:rgba(0,0,0,.28);padding:.2rem .55rem;border-radius:.35rem;backdrop-filter:blur(4px)}
+.proj-body{padding:1.4rem;display:flex;flex-direction:column;gap:.7rem;flex-grow:1}
+.proj-body h3{margin:0;font-size:1.08rem}
+.proj-body p{margin:0;color:var(--ink-soft);font-size:.89rem;flex-grow:1}
+
+/* ===== VEILLE inner ===== */
+.veille-lead{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--primary);border-radius:var(--radius-lg);padding:1.4rem 1.6rem;margin-bottom:1.6rem;color:var(--ink-soft)}
+.sources{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.4rem}
+
+/* ===== CONTACT ===== */
+#contact{background:var(--dark);color:#e2e8f0}
+#contact .sec-title{color:#fff}
+#contact .eyebrow{color:var(--accent)}
+#contact .sec-sub{color:#94a3b8}
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;margin-top:.5rem}
+.contact-card{background:#0f1c30;border:1px solid #1e293b;border-radius:var(--radius-lg);padding:1.4rem;display:flex;flex-direction:column;gap:.5rem}
+.contact-card .k{font-family:var(--mono);font-size:.72rem;color:#64748b;text-transform:uppercase;letter-spacing:.05em}
+.contact-card .v{font-size:.96rem;word-break:break-word}
+.contact-card a.v:hover{color:var(--accent)}
+.contact-social{display:flex;gap:.7rem;margin-top:.4rem}
+.contact-social a{width:42px;height:42px;border-radius:11px;border:1px solid #1e293b;display:grid;place-items:center;color:#cbd5e1;transition:background .15s,color .15s,transform .12s}
+.contact-social a:hover{background:var(--primary);color:#fff;transform:translateY(-3px)}
+
+/* ===== FOOTER ===== */
+footer{background:#060c18;color:#94a3b8;padding:2.2rem 0}
+.foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+.foot .name{color:#fff;font-family:var(--mono);font-weight:600}
+.foot .tag{font-size:.85rem;max-width:42ch}
+.foot-links{display:flex;gap:1rem;font-size:.85rem;flex-wrap:wrap}
+.foot-links a:hover{color:var(--accent)}
+.copyright{border-top:1px solid #1e293b;margin-top:1.4rem;padding-top:1.2rem;font-size:.78rem;color:#64748b;text-align:center}
+
+/* ===== REVEAL ANIM ===== */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.term-body .cursor{animation:none}}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:2.4rem}
+  .terminal{order:-1;max-width:460px}
+  .profile-grid{grid-template-columns:1fr}
+  .nav-links{position:fixed;inset:var(--nav-h) 0 auto 0;background:var(--bg);flex-direction:column;align-items:flex-start;gap:0;padding:.5rem 1.5rem 1.2rem;border-bottom:1px solid var(--line);box-shadow:var(--shadow);transform:translateY(-140%);transition:transform .3s;height:auto}
+  .nav-links.open{transform:none}
+  .nav-links a{width:100%;padding:.8rem 0;border-bottom:1px solid var(--line)}
+  .menu-toggle{display:grid}
+}
+@media (max-width:560px){
+  .hero h1{font-size:2.3rem}
+  .section{padding:3.5rem 0}
+  .foot{flex-direction:column;align-items:flex-start}
+}
+@media print{
+  header,.hero-actions,.hero-social,.menu-toggle,.icon-btn,#contact,footer{display:none}
+  body{background:#fff;color:#000}
+  .card,.terminal{box-shadow:none;border:1px solid #ccc}
+}
+.ic{width:1em;height:1em;display:inline-block;vertical-align:-.125em;flex-shrink:0}
+.foot-social{display:flex;gap:.7rem;margin-top:.9rem}
+.foot-social a{width:36px;height:36px;border-radius:9px;border:1px solid #1e293b;display:grid;place-items:center;color:#94a3b8;transition:background .15s,color .15s,transform .12s}
+.foot-social a:hover{background:var(--primary);color:#fff;transform:translateY(-2px)}
+  .contact-card .k{display:inline-flex;align-items:center;gap:.42em}
+  .contact-card .k .ic{width:.95em;height:.95em;color:var(--accent);flex-shrink:0}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true"><symbol id="i-activity" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2" /></symbol><symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" /></symbol><symbol id="i-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" />
+  <circle cx="12" cy="8" r="6" /></symbol><symbol id="i-book-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v16" />
+  <path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z" /></symbol><symbol id="i-cake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8" />
+  <path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1" />
+  <path d="M2 21h20" />
+  <path d="M7 8v3" />
+  <path d="M12 8v3" />
+  <path d="M17 8v3" />
+  <path d="M7 4h.01" />
+  <path d="M12 4h.01" />
+  <path d="M17 4h.01" /></symbol><symbol id="i-circle-help" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></symbol><symbol id="i-cisco" viewBox="0 0 24 24" fill="currentColor"><path d="M16.331 18.171V17.06l-.022.01c-.25.121-.522.19-.801.203a1.186 1.186 0 01-.806-.237 1.038 1.038 0 01-.352-.498 1.21 1.21 0 01-.023-.667c.052-.225.178-.426.357-.569.16-.134.355-.218.562-.242a1.85 1.85 0 011.061.198l.024.013v-1.117l-.051-.014a2.862 2.862 0 00-1.011-.132 2.34 2.34 0 00-.903.206c-.287.132-.54.327-.739.571a2.221 2.221 0 00-.04 2.705c.295.378.709.645 1.175.756.491.12 1.006.102 1.487-.052l.082-.023M5.336 18.171V17.06l-.022.01c-.25.121-.522.19-.801.203a1.183 1.183 0 01-.806-.237 1.03 1.03 0 01-.351-.498 1.202 1.202 0 01-.024-.667c.052-.225.177-.426.357-.569.16-.134.355-.218.562-.242a1.85 1.85 0 011.061.198l.024.013v-1.117l-.051-.014a2.862 2.862 0 00-1.011-.132 2.344 2.344 0 00-.903.206 2.08 2.08 0 00-.74.571 2.224 2.224 0 00-.041 2.705 2.11 2.11 0 001.176.756c.491.12 1.005.102 1.487-.052l.083-.023M9.26 17.249l-.004.957.07.012c.22.041.441.069.664.085.195.019.391.022.587.012.187-.014.372-.049.551-.104.21-.06.405-.163.571-.305a1.16 1.16 0 00.333-.478 1.31 1.31 0 00-.007-.96 1.068 1.068 0 00-.298-.414 1.261 1.261 0 00-.438-.255l-.722-.268a.388.388 0 01-.197-.188.245.245 0 01.008-.219.382.382 0 01.154-.142.798.798 0 01.257-.074c.153-.022.308-.021.46.005.18.02.358.051.533.096l.038.008v-.883l-.069-.015a4.749 4.749 0 00-.543-.097 2.844 2.844 0 00-.714-.003c-.3.027-.585.143-.821.33-.16.126-.281.293-.351.484-.104.29-.105.608 0 .899.054.145.14.274.252.381.097.093.207.173.327.236.157.084.324.149.497.195.057.017.114.035.17.054l.085.031.024.01c.084.03.162.078.226.14.045.042.08.094.101.151a.325.325 0 01.001.161.339.339 0 01-.166.198.856.856 0 01-.275.086 2.032 2.032 0 01-.427.021 5.208 5.208 0 01-.557-.074 9.195 9.195 0 01-.287-.067l-.033-.006zm-2.475.995h1.05v-4.167h-1.05v4.167zm12.162-2.936a1.095 1.095 0 011.541.158 1.094 1.094 0 01-.157 1.541l-.017.014a1.096 1.096 0 01-1.367-1.713m-1.525.854a2.193 2.193 0 002.666 2.107 2.139 2.139 0 00.701-3.937 2.207 2.207 0 00-3.367 1.83M22.961 10.728a.52.52 0 001.039 0V9.573a.52.52 0 00-1.039 0v1.155M20.117 10.728a.522.522 0 001.041 0V8.139a.521.521 0 00-1.04 0v2.589M17.231 11.771a.521.521 0 001.039 0V6.17a.52.52 0 00-1.039 0v5.601M14.393 10.728a.521.521 0 001.04 0V8.139a.52.52 0 00-1.039 0v2.589M11.494 10.728a.522.522 0 001.039 0V9.573a.52.52 0 00-1.039 0v1.155M8.624 10.728a.52.52 0 001.039 0V8.139a.52.52 0 00-1.039 0v2.589M5.737 11.771a.52.52 0 001.039 0V6.17a.52.52 0 00-1.039 0v5.601M2.876 10.728a.522.522 0 001.04 0V8.139a.52.52 0 00-1.039 0v2.589M0 10.728a.521.521 0 001.039 0V9.573a.52.52 0 00-1.039 0v1.155"/></symbol><symbol id="i-docker" viewBox="0 0 24 24" fill="currentColor"><path d="M13.983 11.078h2.119a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.119a.185.185 0 00-.185.185v1.888c0 .102.083.185.185.185m-2.954-5.43h2.118a.186.186 0 00.186-.186V3.574a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.888c0 .102.082.185.185.185m0 2.716h2.118a.187.187 0 00.186-.186V6.29a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.887c0 .102.082.185.185.186m-2.93 0h2.12a.186.186 0 00.184-.186V6.29a.185.185 0 00-.185-.185H8.1a.185.185 0 00-.185.185v1.887c0 .102.083.185.185.186m-2.964 0h2.119a.186.186 0 00.185-.186V6.29a.185.185 0 00-.185-.185H5.136a.186.186 0 00-.186.185v1.887c0 .102.084.185.186.186m5.893 2.715h2.118a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.118a.185.185 0 00-.185.185v1.888c0 .102.082.185.185.185m-2.93 0h2.12a.185.185 0 00.184-.185V9.006a.185.185 0 00-.184-.186h-2.12a.185.185 0 00-.184.185v1.888c0 .102.083.185.185.185m-2.964 0h2.119a.185.185 0 00.185-.185V9.006a.185.185 0 00-.184-.186h-2.12a.186.186 0 00-.186.186v1.887c0 .102.084.185.186.185m-2.92 0h2.12a.185.185 0 00.184-.185V9.006a.185.185 0 00-.184-.186h-2.12a.185.185 0 00-.184.185v1.888c0 .102.082.185.185.185M23.763 9.89c-.065-.051-.672-.51-1.954-.51-.338.001-.676.03-1.01.087-.248-1.7-1.653-2.53-1.716-2.566l-.344-.199-.226.327c-.284.438-.49.922-.612 1.43-.23.97-.09 1.882.403 2.661-.595.332-1.55.413-1.744.42H.751a.751.751 0 00-.75.748 11.376 11.376 0 00.692 4.062c.545 1.428 1.355 2.48 2.41 3.124 1.18.723 3.1 1.137 5.275 1.137.983.003 1.963-.086 2.93-.266a12.248 12.248 0 003.823-1.389c.98-.567 1.86-1.288 2.61-2.136 1.252-1.418 1.998-2.997 2.553-4.4h.221c1.372 0 2.215-.549 2.68-1.009.309-.293.55-.65.707-1.046l.098-.288Z"/></symbol><symbol id="i-file-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <path d="M12 18v-6" />
+  <path d="m9 15 3 3 3-3" /></symbol><symbol id="i-folder-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2" /></symbol><symbol id="i-footprints" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z" />
+  <path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z" />
+  <path d="M16 17h4" />
+  <path d="M4 13h4" /></symbol><symbol id="i-gauge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 14 4-4" />
+  <path d="M3.34 19a10 10 0 1 1 17.32 0" /></symbol><symbol id="i-git" viewBox="0 0 24 24" fill="currentColor"><path d="M13.09 23.549a1.54 1.54 0 0 1-2.18 0L.451 13.089a1.54 1.54 0 0 1 0-2.179l7.191-7.19 2.733 2.733a1.85 1.85 0 0 0 .964 2.326v6.66a1.849 1.849 0 1 0 1.54 0V8.957l2.508 2.508a1.85 1.85 0 1 0 1.09-1.09l-2.634-2.634a1.85 1.85 0 0 0-2.378-2.377L8.73 2.63 10.91.451a1.54 1.54 0 0 1 2.179 0l10.459 10.46a1.54 1.54 0 0 1 0 2.179z"/></symbol><symbol id="i-github" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol><symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+  <path d="M2 12h20" /></symbol><symbol id="i-graduation-cap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+  <path d="M22 10v6" />
+  <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" /></symbol><symbol id="i-hard-drive" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 16h.01" />
+  <path d="M2.212 11.577a2 2 0 0 0-.212.896V18a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5.527a2 2 0 0 0-.212-.896L18.55 5.11A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z" />
+  <path d="M21.946 12.013H2.054" />
+  <path d="M6 16h.01" /></symbol><symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" /></symbol><symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <path d="M12 16v-4" />
+  <path d="M12 8h.01" /></symbol><symbol id="i-key-round" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" />
+  <circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /></symbol><symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" />
+  <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />
+  <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></symbol><symbol id="i-linkedin" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></symbol><symbol id="i-linux" viewBox="0 0 24 24" fill="currentColor"><path d="M12.504 0c-.155 0-.315.008-.48.021-4.226.333-3.105 4.807-3.17 6.298-.076 1.092-.3 1.953-1.05 3.02-.885 1.051-2.127 2.75-2.716 4.521-.278.832-.41 1.684-.287 2.489a.424.424 0 00-.11.135c-.26.268-.45.6-.663.839-.199.199-.485.267-.797.4-.313.136-.658.269-.864.68-.09.189-.136.394-.132.602 0 .199.027.4.055.536.058.399.116.728.04.97-.249.68-.28 1.145-.106 1.484.174.334.535.47.94.601.81.2 1.91.135 2.774.6.926.466 1.866.67 2.616.47.526-.116.97-.464 1.208-.946.587-.003 1.23-.269 2.26-.334.699-.058 1.574.267 2.577.2.025.134.063.198.114.333l.003.003c.391.778 1.113 1.132 1.884 1.071.771-.06 1.592-.536 2.257-1.306.631-.765 1.683-1.084 2.378-1.503.348-.199.629-.469.649-.853.023-.4-.2-.811-.714-1.376v-.097l-.003-.003c-.17-.2-.25-.535-.338-.926-.085-.401-.182-.786-.492-1.046h-.003c-.059-.054-.123-.067-.188-.135a.357.357 0 00-.19-.064c.431-1.278.264-2.55-.173-3.694-.533-1.41-1.465-2.638-2.175-3.483-.796-1.005-1.576-1.957-1.56-3.368.026-2.152.236-6.133-3.544-6.139zm.529 3.405h.013c.213 0 .396.062.584.198.19.135.33.332.438.533.105.259.158.459.166.724 0-.02.006-.04.006-.06v.105a.086.086 0 01-.004-.021l-.004-.024a1.807 1.807 0 01-.15.706.953.953 0 01-.213.335.71.71 0 00-.088-.042c-.104-.045-.198-.064-.284-.133a1.312 1.312 0 00-.22-.066c.05-.06.146-.133.183-.198.053-.128.082-.264.088-.402v-.02a1.21 1.21 0 00-.061-.4c-.045-.134-.101-.2-.183-.333-.084-.066-.167-.132-.267-.132h-.016c-.093 0-.176.03-.262.132a.8.8 0 00-.205.334 1.18 1.18 0 00-.09.4v.019c.002.089.008.179.02.267-.193-.067-.438-.135-.607-.202a1.635 1.635 0 01-.018-.2v-.02a1.772 1.772 0 01.15-.768c.082-.22.232-.406.43-.533a.985.985 0 01.594-.2zm-2.962.059h.036c.142 0 .27.048.399.135.146.129.264.288.344.465.09.199.14.4.153.667v.004c.007.134.006.2-.002.266v.08c-.03.007-.056.018-.083.024-.152.055-.274.135-.393.2.012-.09.013-.18.003-.267v-.015c-.012-.133-.04-.2-.082-.333a.613.613 0 00-.166-.267.248.248 0 00-.183-.064h-.021c-.071.006-.13.04-.186.132a.552.552 0 00-.12.27.944.944 0 00-.023.33v.015c.012.135.037.2.08.334.046.134.098.2.166.268.01.009.02.018.034.024-.07.057-.117.07-.176.136a.304.304 0 01-.131.068 2.62 2.62 0 01-.275-.402 1.772 1.772 0 01-.155-.667 1.759 1.759 0 01.08-.668 1.43 1.43 0 01.283-.535c.128-.133.26-.2.418-.2zm1.37 1.706c.332 0 .733.065 1.216.399.293.2.523.269 1.052.468h.003c.255.136.405.266.478.399v-.131a.571.571 0 01.016.47c-.123.31-.516.643-1.063.842v.002c-.268.135-.501.333-.775.465-.276.135-.588.292-1.012.267a1.139 1.139 0 01-.448-.067 3.566 3.566 0 01-.322-.198c-.195-.135-.363-.332-.612-.465v-.005h-.005c-.4-.246-.616-.512-.686-.71-.07-.268-.005-.47.193-.6.224-.135.38-.271.483-.336.104-.074.143-.102.176-.131h.002v-.003c.169-.202.436-.47.839-.601.139-.036.294-.065.466-.065zm2.8 2.142c.358 1.417 1.196 3.475 1.735 4.473.286.534.855 1.659 1.102 3.024.156-.005.33.018.513.064.646-1.671-.546-3.467-1.089-3.966-.22-.2-.232-.335-.123-.335.59.534 1.365 1.572 1.646 2.757.13.535.16 1.104.021 1.67.067.028.135.06.205.067 1.032.534 1.413.938 1.23 1.537v-.043c-.06-.003-.12 0-.18 0h-.016c.151-.467-.182-.825-1.065-1.224-.915-.4-1.646-.336-1.77.465-.008.043-.013.066-.018.135-.068.023-.139.053-.209.064-.43.268-.662.669-.793 1.187-.13.533-.17 1.156-.205 1.869v.003c-.02.334-.17.838-.319 1.35-1.5 1.072-3.58 1.538-5.348.334a2.645 2.645 0 00-.402-.533 1.45 1.45 0 00-.275-.333c.182 0 .338-.03.465-.067a.615.615 0 00.314-.334c.108-.267 0-.697-.345-1.163-.345-.467-.931-.995-1.788-1.521-.63-.4-.986-.87-1.15-1.396-.165-.534-.143-1.085-.015-1.645.245-1.07.873-2.11 1.274-2.763.107-.065.037.135-.408.974-.396.751-1.14 2.497-.122 3.854a8.123 8.123 0 01.647-2.876c.564-1.278 1.743-3.504 1.836-5.268.048.036.217.135.289.202.218.133.38.333.59.465.21.201.477.335.876.335.039.003.075.006.11.006.412 0 .73-.134.997-.268.29-.134.52-.334.74-.4h.005c.467-.135.835-.402 1.044-.7zm2.185 8.958c.037.6.343 1.245.882 1.377.588.134 1.434-.333 1.791-.765l.211-.01c.315-.007.577.01.847.268l.003.003c.208.199.305.53.391.876.085.4.154.78.409 1.066.486.527.645.906.636 1.14l.003-.007v.018l-.003-.012c-.015.262-.185.396-.498.595-.63.401-1.746.712-2.457 1.57-.618.737-1.37 1.14-2.036 1.191-.664.053-1.237-.2-1.574-.898l-.005-.003c-.21-.4-.12-1.025.056-1.69.176-.668.428-1.344.463-1.897.037-.714.076-1.335.195-1.814.12-.465.308-.797.641-.984l.045-.022zm-10.814.049h.01c.053 0 .105.005.157.014.376.055.706.333 1.023.752l.91 1.664.003.003c.243.533.754 1.064 1.189 1.637.434.598.77 1.131.729 1.57v.006c-.057.744-.48 1.148-1.125 1.294-.645.135-1.52.002-2.395-.464-.968-.536-2.118-.469-2.857-.602-.369-.066-.61-.2-.723-.4-.11-.2-.113-.602.123-1.23v-.004l.002-.003c.117-.334.03-.752-.027-1.118-.055-.401-.083-.71.043-.94.16-.334.396-.4.69-.533.294-.135.64-.202.915-.47h.002v-.002c.256-.268.445-.601.668-.838.19-.201.38-.336.663-.336zm7.159-9.074c-.435.201-.945.535-1.488.535-.542 0-.97-.267-1.28-.466-.154-.134-.28-.268-.373-.335-.164-.134-.144-.333-.074-.333.109.016.129.134.199.2.096.066.215.2.36.333.292.2.68.467 1.167.467.485 0 1.053-.267 1.398-.466.195-.135.445-.334.648-.467.156-.136.149-.267.279-.267.128.016.034.134-.147.332a8.097 8.097 0 01-.69.468zm-1.082-1.583V5.64c-.006-.02.013-.042.029-.05.074-.043.18-.027.26.004.063 0 .16.067.15.135-.006.049-.085.066-.135.066-.055 0-.092-.043-.141-.068-.052-.018-.146-.008-.163-.065zm-.551 0c-.02.058-.113.049-.166.066-.047.025-.086.068-.14.068-.05 0-.13-.02-.136-.068-.01-.066.088-.133.15-.133.08-.031.184-.047.259-.005.019.009.036.03.03.05v.02h.003z"/></symbol><symbol id="i-list-tree" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5h13" />
+  <path d="M13 12h8" />
+  <path d="M13 19h8" />
+  <path d="M3 10a2 2 0 0 0 2 2h3" />
+  <path d="M3 5v12a2 2 0 0 0 2 2h3" /></symbol><symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+  <rect x="2" y="4" width="20" height="16" rx="2" /></symbol><symbol id="i-map-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+  <circle cx="12" cy="10" r="3" /></symbol><symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16" />
+  <path d="M4 12h16" />
+  <path d="M4 19h16" /></symbol><symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></symbol><symbol id="i-network" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="16" y="16" width="6" height="6" rx="1" />
+  <rect x="2" y="16" width="6" height="6" rx="1" />
+  <rect x="9" y="2" width="6" height="6" rx="1" />
+  <path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3" />
+  <path d="M12 12V8" /></symbol><symbol id="i-phone-call" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2a9 9 0 0 1 9 9" />
+  <path d="M13 6a5 5 0 0 1 5 5" />
+  <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></symbol><symbol id="i-python" viewBox="0 0 24 24" fill="currentColor"><path d="M14.25.18l.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.77l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.06H3.17l-.21-.03-.28-.07-.32-.12-.35-.18-.36-.26-.36-.36-.35-.46-.32-.59-.28-.73-.21-.88-.14-1.05-.05-1.23.06-1.22.16-1.04.24-.87.32-.71.36-.57.4-.44.42-.33.42-.24.4-.16.36-.1.32-.05.24-.01h.16l.06.01h8.16v-.83H6.18l-.01-2.75-.02-.37.05-.34.11-.31.17-.28.25-.26.31-.23.38-.2.44-.18.51-.15.58-.12.64-.1.71-.06.77-.04.84-.02 1.27.05zm-6.3 1.98l-.23.33-.08.41.08.41.23.34.33.22.41.09.41-.09.33-.22.23-.34.08-.41-.08-.41-.23-.33-.33-.22-.41-.09-.41.09zm13.09 3.95l.28.06.32.12.35.18.36.27.36.35.35.47.32.59.28.73.21.88.14 1.04.05 1.23-.06 1.23-.16 1.04-.24.86-.32.71-.36.57-.4.45-.42.33-.42.24-.4.16-.36.09-.32.05-.24.02-.16-.01h-8.22v.82h5.84l.01 2.76.02.36-.05.34-.11.31-.17.29-.25.25-.31.24-.38.2-.44.17-.51.15-.58.13-.64.09-.71.07-.77.04-.84.01-1.27-.04-1.07-.14-.9-.2-.73-.25-.59-.3-.45-.33-.34-.34-.25-.34-.16-.33-.1-.3-.04-.25-.02-.2.01-.13v-5.34l.05-.64.13-.54.21-.46.26-.38.3-.32.33-.24.35-.2.35-.14.33-.1.3-.06.26-.04.21-.02.13-.01h5.84l.69-.05.59-.14.5-.21.41-.28.33-.32.27-.35.2-.36.15-.36.1-.35.07-.32.04-.28.02-.21V6.07h2.09l.14.01zm-6.47 14.25l-.23.33-.08.41.08.41.23.33.33.23.41.08.41-.08.33-.23.23-.33.08-.41-.08-.41-.23-.33-.33-.23-.41-.08-.41.08z"/></symbol><symbol id="i-route" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="19" r="3" />
+  <path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" />
+  <circle cx="18" cy="5" r="3" /></symbol><symbol id="i-rss" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11a9 9 0 0 1 9 9" />
+  <path d="M4 4a16 16 0 0 1 16 16" />
+  <circle cx="5" cy="19" r="1" /></symbol><symbol id="i-satellite-dish" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 12a6 6 0 00-6-6" />
+  <path d="M2.824 10.459a8 8 0 0010.717 10.717c.558-.276.623-1.012.183-1.452l-9.448-9.448c-.44-.44-1.176-.375-1.452.183" />
+  <path d="M22 12A10 10 0 0012 2" />
+  <path d="m9 15 4-4" /></symbol><symbol id="i-school" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 21v-3a2 2 0 0 0-4 0v3" />
+  <path d="M18 4.933V21" />
+  <path d="m4 6 7.106-3.79a2 2 0 0 1 1.788 0L20 6" />
+  <path d="m6 11-3.52 2.147a1 1 0 0 0-.48.854V19a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a1 1 0 0 0-.48-.853L18 11" />
+  <path d="M6 4.933V21" />
+  <circle cx="12" cy="9" r="2" /></symbol><symbol id="i-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" />
+  <path d="m21.854 2.147-10.94 10.939" /></symbol><symbol id="i-server" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="8" x="2" y="2" rx="2" ry="2" />
+  <rect width="20" height="8" x="2" y="14" rx="2" ry="2" />
+  <line x1="6" x2="6.01" y1="6" y2="6" />
+  <line x1="6" x2="6.01" y1="18" y2="18" /></symbol><symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /></symbol><symbol id="i-shield-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="M12 8v4" />
+  <path d="M12 16h.01" /></symbol><symbol id="i-shield-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" /></symbol><symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" /></symbol><symbol id="i-terminal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19h8" />
+  <path d="m4 17 6-6-6-6" /></symbol><symbol id="i-windows" viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></symbol><symbol id="i-workflow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="8" x="3" y="3" rx="2" />
+  <path d="M7 11v4a2 2 0 0 0 2 2h4" />
+  <rect width="8" height="8" x="13" y="13" rx="2" /></symbol></svg>
+
+<!-- ======================= NAV ======================= -->
+<header>
+  <div class="wrap">
+    <nav>
+      <a href="#accueil" class="brand"><span class="badge">TD</span>Théo&nbsp;DAVID</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#parcours">Parcours</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#experiences">Expériences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#veille">Veille</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-tools">
+        <button class="icon-btn" id="themeBtn" aria-label="Changer de thème"><svg class="ic" aria-hidden="true"><use href="#i-moon"></use></svg></button>
+        <button class="icon-btn menu-toggle" id="menuBtn" aria-label="Menu"><svg class="ic" aria-hidden="true"><use href="#i-menu"></use></svg></button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- ======================= HERO ======================= -->
+<section id="accueil" class="hero">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <span class="avail"><span class="dot"></span> Disponible pour un stage · janv. → févr. 2027</span>
+      <p class="hi">Bonjour, je suis</p>
+      <h1>Théo DAVID</h1>
+      <p class="role">Étudiant en <b>BTS SIO — option SISR</b></p>
+      <p class="lede">Je construis, sécurise et supervise des infrastructures : serveurs Windows et Linux, réseaux, virtualisation et supervision. J'aime comprendre une panne de bout en bout, du câble à la couche applicative.</p>
+      <div class="hero-actions">
+        <a href="#projets" class="btn btn-primary"><svg class="ic" aria-hidden="true"><use href="#i-workflow"></use></svg> Voir mes projets</a>
+        <a href="#contact" class="btn btn-ghost"><svg class="ic" aria-hidden="true"><use href="#i-send"></use></svg> Me contacter</a>
+      </div>
+      <div class="hero-social">
+        <a href="https://www.linkedin.com/in/th%C3%A9o-david-7079433b2" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn"><svg class="ic" aria-hidden="true"><use href="#i-linkedin"></use></svg></a>
+        <a href="https://github.com/davidt-design" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><svg class="ic" aria-hidden="true"><use href="#i-github"></use></svg></a>
+        <a href="mailto:theodavid49300@gmail.com" title="Email" aria-label="Email"><svg class="ic" aria-hidden="true"><use href="#i-mail"></use></svg></a>
+        <a href="cv-theo-david.pdf" download title="Télécharger mon CV" aria-label="CV"><svg class="ic" aria-hidden="true"><use href="#i-file-down"></use></svg></a>
+      </div>
+    </div>
+
+    <div class="terminal reveal" aria-hidden="true">
+      <div class="term-bar"><span class="r"></span><span class="y"></span><span class="g"></span><span class="ttl">theo@sisr:~</span></div>
+      <div class="term-body">
+        <div><span class="c1">$</span> whoami</div>
+        <div>theo_david <span class="c1">— étudiant BTS SIO SISR</span></div>
+        <div><span class="c1">$</span> cat stack.txt</div>
+        <div><span class="c2">systemes</span>&nbsp; : Windows&nbsp;Server, Active&nbsp;Directory, Debian</div>
+        <div><span class="c4">reseau</span>&nbsp;&nbsp;&nbsp; : VLAN, DNS/Bind9, routage, DMZ</div>
+        <div><span class="c3">supervis.</span> : Zabbix, SNMP, alertes</div>
+        <div><span class="c1">$</span> zabbix_server --status</div>
+        <div><span class="c3">● running</span> <span class="c1">— 0 alerte critique</span></div>
+        <div><span class="c1">$</span> <span class="cursor"></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= PROFIL ======================= -->
+<section id="profil" class="section bg-alt">
+  <div class="wrap">
+    <p class="eyebrow">Profil</p>
+    <h2 class="sec-title">Qui je suis</h2>
+    <p class="sec-sub">Un aperçu rapide de mon profil et de ce qui me fait avancer, en dehors des salles machines.</p>
+    <div class="profile-grid">
+      <div class="card pcard reveal">
+        <h3><svg class="ic" aria-hidden="true"><use href="#i-info"></use></svg> Informations</h3>
+        <ul class="info-list">
+          <li><svg class="ic" aria-hidden="true"><use href="#i-graduation-cap"></use></svg> 2ᵉ année de BTS SIO — option SISR</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-school"></use></svg> ESUPEC · Lycée Sainte-Marie, Cholet (49)</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-map-pin"></use></svg> Trémentines (49), Pays de la Loire</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-cake"></use></svg> 22 ans</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-mail"></use></svg> <a href="mailto:theodavid49300@gmail.com">theodavid49300@gmail.com</a></li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-award"></use></svg> Cisco CCNA 200-301 <span class="status-pill">en préparation</span></li>
+        </ul>
+      </div>
+      <div class="card pcard reveal">
+        <h3><svg class="ic" aria-hidden="true"><use href="#i-heart"></use></svg> Centres d'intérêt</h3>
+        <div class="interests">
+          <span class="interest"><svg class="ic" aria-hidden="true"><use href="#i-footprints"></use></svg> Course à pied</span>
+          <span class="interest"><svg class="ic" aria-hidden="true"><use href="#i-server"></use></svg> Homelab &amp; auto-hébergement</span>
+          <span class="interest"><svg class="ic" aria-hidden="true"><use href="#i-network"></use></svg> Réseaux</span>
+          <span class="interest"><svg class="ic" aria-hidden="true"><use href="#i-rss"></use></svg> Veille tech</span>
+          <span class="interest"><svg class="ic" aria-hidden="true"><use href="#i-linux"></use></svg> Linux</span>
+        </div>
+        <p style="color:var(--gray);font-size:.9rem;margin:1.2rem 0 0">Coureur au club Entente des Mauges (athlétisme). Mon projet perso <b>Running Tracker</b> vient d'ailleurs de là : croiser ma passion pour la course et l'envie d'héberger mes propres services (voir la section Projets).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= PARCOURS ======================= -->
+<section id="parcours" class="section">
+  <div class="wrap">
+    <p class="eyebrow">Parcours scolaire</p>
+    <h2 class="sec-title">Ma formation</h2>
+    <p class="sec-sub">Le chemin qui m'a mené vers l'administration des systèmes et des réseaux.</p>
+    <div class="timeline">
+      <div class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <div class="tl-date">2025 — 2027</div>
+        <div class="card tl-card">
+          <h3>BTS SIO — Option SISR</h3>
+          <div class="tl-sub">ESUPEC · Lycée Sainte-Marie, Cholet (49)</div>
+          <p>Solutions d'Infrastructure, Systèmes et Réseaux. Administration de serveurs Windows et Linux, virtualisation, réseau, supervision et cybersécurité des infrastructures.</p>
+          <div class="tag-row">
+            <span class="mini-tag">AP0</span><span class="mini-tag">AP1</span><span class="mini-tag">AP2</span>
+          </div>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <div class="tl-date">2022 — 2023</div>
+        <div class="card tl-card">
+          <h3>Licence 1 — Sciences de la Vie, de la Terre et de la Chimie</h3>
+          <div class="tl-sub">Université d'Angers</div>
+          <p>Une première orientation scientifique, avant de me réorienter vers l'informatique — le domaine des outils que j'utilisais au quotidien et que je voulais comprendre en profondeur.</p>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <div class="tl-date">Juin 2022</div>
+        <div class="card tl-card">
+          <h3>Baccalauréat Général</h3>
+          <div class="tl-sub">Lycée Europe Robert Schuman, Cholet</div>
+          <p>Spécialités Mathématiques et Physique-Chimie.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= COMPETENCES ======================= -->
+<section id="competences" class="section bg-alt">
+  <div class="wrap">
+    <p class="eyebrow">Compétences techniques</p>
+    <h2 class="sec-title">Ce que je maîtrise</h2>
+    <p class="sec-sub">Regroupées par domaine. Chaque document de preuve ci-dessous pointe directement sur la bonne réalisation — le lien « Supervision SNMP » ouvre la section SNMP, pas le reste.</p>
+    <div class="skill-grid">
+      <div class="card skill-cat reveal">
+        <h3><svg class="ic" aria-hidden="true"><use href="#i-windows"></use></svg> Systèmes</h3>
+        <div class="skill-tags">
+          <span class="stag"><svg class="ic" aria-hidden="true"><use href="#i-windows"></use></svg> Windows Server</span>
+          <span class="stag"><svg class="ic" aria-hidden="true"><use href="#i-list-tree"></use></svg> Active Directory</span>
+          <span class="stag"><svg class="ic" aria-hidden="true"><use href="#i-shield-check"></use></svg> GPO</span>
+          <span class="stag"><svg class="ic" aria-hidden="true"><use href="#i-linux"></use></svg> Debian 12</span>
+          <span class="stag"><svg class="ic" aria-hidden="true"><use href="#i-layers"></use></svg> Virtualisation</span>
+        </div>
+      </div>
+      <div class="card skill-cat reveal">
+        <h3><svg class="ic" aria-hidden="true"><use href="#i-network"></use></svg> Réseau</h3>
+        <div class="skill-tags">
+          <span class="stag"><svg class="ic" aria-hidden="true"><use href="#i-workflow"></use></svg> VLAN 802.1Q</span>
+          <span class="stag"><svg class="ic" aria-hidden="true"><use href="#i-route"></use></svg> Routage</span>
+          <span class="stag"><svg class="ic" aria-hidden="true"><use href="#i-globe"></use></svg> DNS / Bind9</span>
+          <span class="stag"><svg class="ic" aria-hidden="true"><use href="#i-phone-call"></use></svg> VoIP</span>
+          <span class="stag"><svg class="ic" aria-hidden="true"><use href="#i-shield"></use></svg> DMZ</span>
+        </div>
+      </div>
+      <div class="card skill-cat reveal">
+        <h3><svg class="ic" aria-hidden="true"><use href="#i-gauge"></use></svg> Supervision &amp; sécurité</h3>
+        <div class="skill-tags">
+          <span class="stag"><svg class="ic" aria-hidden="true"><use href="#i-activity"></use></svg> Zabbix</span>
+          <span class="stag"><svg class="ic" aria-hidden="true"><use href="#i-satellite-dish"></use></svg> SNMP</span>
+          <span class="stag"><svg class="ic" aria-hidden="true"><use href="#i-key-round"></use></svg> MFA</span>
+          <span class="stag"><svg class="ic" aria-hidden="true"><use href="#i-hard-drive"></use></svg> RAID &amp; sauvegarde</span>
+          <span class="stag"><svg class="ic" aria-hidden="true"><use href="#i-shield-alert"></use></svg> Antivirus</span>
+        </div>
+      </div>
+      <div class="card skill-cat reveal">
+        <h3><svg class="ic" aria-hidden="true"><use href="#i-terminal"></use></svg> Scripting &amp; outils</h3>
+        <div class="skill-tags">
+          <span class="stag"><svg class="ic" aria-hidden="true"><use href="#i-terminal"></use></svg> PowerShell</span>
+          <span class="stag"><svg class="ic" aria-hidden="true"><use href="#i-python"></use></svg> Python</span>
+          <span class="stag"><svg class="ic" aria-hidden="true"><use href="#i-docker"></use></svg> Docker</span>
+          <span class="stag"><svg class="ic" aria-hidden="true"><use href="#i-git"></use></svg> Git</span>
+          <span class="stag"><svg class="ic" aria-hidden="true"><use href="#i-workflow"></use></svg> Packet Tracer</span>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="proof-h reveal"><svg class="ic" aria-hidden="true"><use href="#i-shield-check"></use></svg> Documents de preuve</h3>
+    <div class="grid-2">
+      <div class="card proof-doc reveal">
+        <div class="pd-head">
+          <svg class="ic" aria-hidden="true"><use href="#i-folder-open"></use></svg>
+          <div>
+            <h4>Ateliers professionnels</h4>
+            <span>Active Directory, lecteurs réseau, DNS / Bind9, GPO, RAID 5 &amp; sauvegarde</span>
+          </div>
+        </div>
+        <div class="pd-links">
+          <a href="https://docs.google.com/document/d/1JCSLqYBbCdNA_UjlztuPoWRh_FWqx8qpWV-nOF0nncU/edit#heading=h.ps718l7mx0r6" target="_blank" rel="noopener">Active Directory</a>
+          <a href="https://docs.google.com/document/d/1JCSLqYBbCdNA_UjlztuPoWRh_FWqx8qpWV-nOF0nncU/edit#heading=h.azccgttjznfl" target="_blank" rel="noopener">DNS Debian / Bind9</a>
+          <a href="https://docs.google.com/document/d/1JCSLqYBbCdNA_UjlztuPoWRh_FWqx8qpWV-nOF0nncU/edit#heading=h.qxd77h4nf23b" target="_blank" rel="noopener">GPO</a>
+          <a href="https://docs.google.com/document/d/1JCSLqYBbCdNA_UjlztuPoWRh_FWqx8qpWV-nOF0nncU/edit#heading=h.djo4jcywx9ze" target="_blank" rel="noopener">RAID &amp; sauvegarde</a>
+        </div>
+      </div>
+      <div class="card proof-doc reveal">
+        <div class="pd-head">
+          <svg class="ic" aria-hidden="true"><use href="#i-folder-open"></use></svg>
+          <div>
+            <h4>Stage Prosystm — supervision &amp; support</h4>
+            <span>Zabbix (SNMP, alertes), support &amp; déploiement, infrastructure réseau</span>
+          </div>
+        </div>
+        <div class="pd-links">
+          <a href="https://docs.google.com/document/d/1zeKVR0n30oMkXavb9L-XjBunnykatomQiZXr_g5_FBQ/edit#heading=h.mxyq2ilzs6wq" target="_blank" rel="noopener">Projet Zabbix</a>
+          <a href="https://docs.google.com/document/d/1zeKVR0n30oMkXavb9L-XjBunnykatomQiZXr_g5_FBQ/edit#heading=h.sgf5lgfamreu" target="_blank" rel="noopener">Supervision SNMP</a>
+          <a href="https://docs.google.com/document/d/1zeKVR0n30oMkXavb9L-XjBunnykatomQiZXr_g5_FBQ/edit#heading=h.qqu5mlfq3ayr" target="_blank" rel="noopener">Support &amp; déploiement</a>
+          <a href="https://docs.google.com/document/d/1zeKVR0n30oMkXavb9L-XjBunnykatomQiZXr_g5_FBQ/edit#heading=h.y8vl5oldflnr" target="_blank" rel="noopener">Infrastructure réseau</a>
+        </div>
+      </div>
+    </div>
+    <p class="proof-note reveal">⚠ Ces documents sont sur ton Drive et actuellement privés : passe-les en « Tout utilisateur disposant du lien&nbsp;→&nbsp;Lecteur » pour qu'un recruteur ou le jury puisse les ouvrir.</p>
+  </div>
+</section>
+
+<!-- ======================= CERTIFICATIONS ======================= -->
+<section id="certifications" class="section">
+  <div class="wrap">
+    <p class="eyebrow">Certifications &amp; formations</p>
+    <h2 class="sec-title">Je continue d'apprendre</h2>
+    <p class="sec-sub">Certification visée et formations menées en autonomie pour approfondir mes compétences.</p>
+    <div class="grid-3">
+      <div class="card info-card reveal">
+        <span class="chip-top"><svg class="ic" aria-hidden="true"><use href="#i-cisco"></use></svg> Cisco</span>
+        <h3>CCNA 200-301 <span class="status-pill">en préparation</span></h3>
+        <p>Certification réseau de référence : adressage et sous-réseaux, commutation et VLAN, routage, sécurité des accès et bases de l'automatisation. En préparation en parallèle de ma 2ᵉ année.</p>
+      </div>
+      <div class="card info-card reveal">
+        <span class="chip-top"><svg class="ic" aria-hidden="true"><use href="#i-gauge"></use></svg> Autoformation</span>
+        <h3>Supervision avec Zabbix</h3>
+        <p>Appris en autonomie puis mis en œuvre en stage : installation du serveur, découverte SNMP, création de déclencheurs et de notifications d'alertes. De la théorie à un service en production.</p>
+        <a class="card-link" href="https://docs.google.com/document/d/1zeKVR0n30oMkXavb9L-XjBunnykatomQiZXr_g5_FBQ/edit#heading=h.mxyq2ilzs6wq" target="_blank" rel="noopener">Voir la preuve <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      </div>
+      <div class="card info-card reveal">
+        <span class="chip-top"><svg class="ic" aria-hidden="true"><use href="#i-docker"></use></svg> Autoformation</span>
+        <h3>Docker &amp; auto-hébergement</h3>
+        <p>Conteneurisation, reverse proxy (Traefik) et déploiement de services sur mon propre serveur. Compétences appliquées à mon projet personnel Running Tracker.</p>
+        <a class="card-link" href="#projets">Voir le projet <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= EXPERIENCES ======================= -->
+<section id="experiences" class="section bg-alt">
+  <div class="wrap">
+    <p class="eyebrow">Expériences professionnelles</p>
+    <h2 class="sec-title">Sur le terrain</h2>
+    <p class="sec-sub">Mes périodes en entreprise et les responsabilités qui m'ont été confiées.</p>
+    <div class="timeline">
+      <div class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <div class="tl-date">2026 · 1re année</div>
+        <div class="card tl-card">
+          <span class="role-pill">Stage — Prosystm</span>
+          <h3>Support, supervision &amp; infrastructure</h3>
+          <div class="tl-sub">Prosystm · infogérance &amp; gestion de parcs, Cholet</div>
+          <p>Projet de supervision confié en autonomie par mon tuteur, mené de l'installation jusqu'à la mise en production des alertes, en parallèle de missions de support et d'infrastructure.</p>
+          <ul style="margin:0 0 .9rem;padding-left:1.1rem;color:var(--ink-soft);font-size:.9rem">
+            <li>Supervision Zabbix : configuration, création d'hôtes et de déclencheurs, suivi des remontées d'alertes, maintenance du serveur en production</li>
+            <li>Intervention en entreprise sur la migration de VLAN et sur la VoIP</li>
+            <li>Intégration de postes au domaine Active Directory, déploiement de GPO</li>
+            <li>Migration d'antivirus sur les postes utilisateurs</li>
+          </ul>
+          <div class="tag-row" style="margin-bottom:.9rem">
+            <span class="mini-tag">Zabbix</span><span class="mini-tag">SNMP</span><span class="mini-tag">VLAN</span><span class="mini-tag">VoIP</span><span class="mini-tag">Active Directory</span><span class="mini-tag">GPO</span>
+          </div>
+          <a class="card-link" href="https://docs.google.com/document/d/1zeKVR0n30oMkXavb9L-XjBunnykatomQiZXr_g5_FBQ/edit#heading=h.mxyq2ilzs6wq" target="_blank" rel="noopener">Détails &amp; preuves <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <div class="tl-date">2023 — 2027</div>
+        <div class="card tl-card">
+          <span class="role-pill">Jobs étudiants &amp; saisonniers</span>
+          <h3>Super U, Boulangerie Leclerc, intérim</h3>
+          <div class="tl-sub">Chemillé · Cholet</div>
+          <p>En parallèle de mes études : préparation de commandes Drive et gestion des stocks (Super U), vente et mise en rayon (Boulangerie Leclerc), manutention et logistique en intérim (Nicoll, La Poste). Rigueur, sens de l'organisation et travail en équipe.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= PROJETS ======================= -->
+<section id="projets" class="section">
+  <div class="wrap">
+    <p class="eyebrow">Projets réalisés</p>
+    <h2 class="sec-title">Mes réalisations</h2>
+    <p class="sec-sub">Projets menés en formation, en stage et à titre personnel. Remplace les visuels par tes captures d'écran quand tu veux (voir le commentaire dans le code).</p>
+    <div class="grid-3">
+
+      <!-- Pour mettre une vraie capture : remplace le bloc .proj-visual par
+           <div class="proj-visual"><img src="assets/images/zabbix.png" alt="" style="width:100%;height:100%;object-fit:cover"><span class="ap">…</span></div> -->
+      <div class="card proj-card reveal">
+        <div class="proj-visual"><svg viewBox="0 0 330 150" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Tableau de supervision"><g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="34" y="24" width="262" height="104" rx="10" opacity=".9"/><line x1="34" y1="48" x2="296" y2="48" opacity=".45"/><circle cx="48" cy="36" r="3" fill="#fff" stroke="none"/><circle cx="60" cy="36" r="3" fill="#fff" stroke="none" opacity=".6"/><circle cx="284" cy="36" r="4" fill="#86efac" stroke="none"/><polyline points="52,110 82,92 104,100 130,70 156,86 182,56 206,74"/><circle cx="130" cy="70" r="3.4" fill="#fff" stroke="none"/><circle cx="182" cy="56" r="3.4" fill="#fff" stroke="none"/><line x1="224" y1="114" x2="224" y2="94"/><line x1="240" y1="114" x2="240" y2="78"/><line x1="256" y1="114" x2="256" y2="88"/><line x1="272" y1="114" x2="272" y2="68"/></g></svg><span class="ap">Stage · Prosystm</span></div>
+        <div class="proj-body">
+          <h3>Supervision réseau avec Zabbix</h3>
+          <p>Déploiement d'un serveur Zabbix de bout en bout : installation, supervision SNMP des équipements, script PowerShell d'appui, déclencheurs et notifications d'alertes par e-mail.</p>
+          <div class="tag-row"><span class="mini-tag">Zabbix</span><span class="mini-tag">SNMP</span><span class="mini-tag">PowerShell</span></div>
+          <a class="card-link" href="https://docs.google.com/document/d/1zeKVR0n30oMkXavb9L-XjBunnykatomQiZXr_g5_FBQ/edit#heading=h.mxyq2ilzs6wq" target="_blank" rel="noopener">Détails <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+        </div>
+      </div>
+
+      <div class="card proj-card reveal">
+        <div class="proj-visual"><svg viewBox="0 0 330 150" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Arborescence Active Directory"><g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="143" y="22" width="44" height="28" rx="6"/><path d="M155 34 h20 M165 34 v-4"/><path d="M165 50 v14 M95 64 h140 M95 64 v14 M165 64 v14 M235 64 v14"/><circle cx="95" cy="94" r="15"/><circle cx="165" cy="94" r="15"/><circle cx="235" cy="94" r="15"/><g stroke-width="2"><circle cx="95" cy="89" r="3.6"/><path d="M88 101 c0 -6 14 -6 14 0"/><circle cx="165" cy="89" r="3.6"/><path d="M158 101 c0 -6 14 -6 14 0"/><circle cx="235" cy="89" r="3.6"/><path d="M228 101 c0 -6 14 -6 14 0"/></g><path d="M255 106 h22 v10 c0 9 -11 14 -11 14 c0 0 -11 -5 -11 -14 z" fill="rgba(255,255,255,.16)"/></g></svg><span class="ap">AP1</span></div>
+        <div class="proj-body">
+          <h3>Active Directory &amp; GPO</h3>
+          <p>Mise en place d'un annuaire Active Directory (arborescence, comptes) et de stratégies de groupe : lecteurs réseau et lecteur commun déployés automatiquement sur le parc.</p>
+          <div class="tag-row"><span class="mini-tag">Windows Server</span><span class="mini-tag">AD</span><span class="mini-tag">GPO</span></div>
+          <a class="card-link" href="https://docs.google.com/document/d/1JCSLqYBbCdNA_UjlztuPoWRh_FWqx8qpWV-nOF0nncU/edit#heading=h.ps718l7mx0r6" target="_blank" rel="noopener">Détails <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+        </div>
+      </div>
+
+      <div class="card proj-card reveal">
+        <div class="proj-visual"><svg viewBox="0 0 330 150" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Serveur DNS, RAID et sauvegarde"><g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="52" y="30" width="92" height="90" rx="8"/><line x1="52" y1="60" x2="144" y2="60"/><line x1="52" y1="90" x2="144" y2="90"/><circle cx="68" cy="45" r="2.8" fill="#86efac" stroke="none"/><line x1="80" y1="45" x2="130" y2="45" opacity=".45"/><circle cx="68" cy="75" r="2.8" fill="#fff" stroke="none"/><line x1="80" y1="75" x2="130" y2="75" opacity=".45"/><circle cx="68" cy="105" r="2.8" fill="#fff" stroke="none"/><line x1="80" y1="105" x2="130" y2="105" opacity=".45"/><g transform="translate(216,42)"><ellipse cx="0" cy="0" rx="32" ry="9"/><path d="M-32 0 v18 a32 9 0 0 0 64 0 v-18"/><ellipse cx="0" cy="18" rx="32" ry="9" opacity=".6"/><path d="M-32 18 v18 a32 9 0 0 0 64 0 v-18" opacity=".85"/><ellipse cx="0" cy="36" rx="32" ry="9" opacity=".5"/><circle cx="20" cy="2" r="2.4" fill="#86efac" stroke="none"/></g></g></svg><span class="ap">AP2</span></div>
+        <div class="proj-body">
+          <h3>DNS, RAID 5 &amp; sauvegarde</h3>
+          <p>Serveur DNS sous Debian 12 avec zones gérées par Bind9, stockage en RAID 5 et sauvegarde automatisée par crontab, du serveur web vers la grappe RAID.</p>
+          <div class="tag-row"><span class="mini-tag">Debian</span><span class="mini-tag">Bind9</span><span class="mini-tag">RAID</span><span class="mini-tag">crontab</span></div>
+          <a class="card-link" href="https://docs.google.com/document/d/1JCSLqYBbCdNA_UjlztuPoWRh_FWqx8qpWV-nOF0nncU/edit#heading=h.azccgttjznfl" target="_blank" rel="noopener">Détails <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+        </div>
+      </div>
+
+      <div class="card proj-card reveal">
+        <div class="proj-visual"><svg viewBox="0 0 330 150" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Suivi de course à pied"><g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="34" y="24" width="262" height="104" rx="10" opacity=".9"/><path d="M58 106 C 84 58, 108 60, 120 86 S 152 120, 172 98 S 198 58, 212 78" stroke-dasharray="1 0"/><circle cx="58" cy="106" r="4" fill="#fff" stroke="none"/><path d="M212 78 c-7 0 -12 5 -12 11 c0 8 12 17 12 17 c0 0 12 -9 12 -17 c0 -6 -5 -11 -12 -11 z" fill="rgba(255,255,255,.16)"/><circle cx="212" cy="89" r="3.4" fill="#fff" stroke="none"/><g stroke-width="2"><line x1="240" y1="114" x2="240" y2="98"/><line x1="253" y1="114" x2="253" y2="86"/><line x1="266" y1="114" x2="266" y2="104"/><line x1="279" y1="114" x2="279" y2="92"/></g></g></svg><span class="ap">Perso</span></div>
+        <div class="proj-body">
+          <h3>Running Tracker</h3>
+          <p>Pipeline complet d'analyse de mes séances de course : API Strava → traitement → base de données → dashboard Python/Streamlit. Déployé en production sur mon serveur personnel (Beelink), conteneurisé avec Docker et routé par un reverse proxy Traefik.</p>
+          <div class="tag-row"><span class="mini-tag">Python</span><span class="mini-tag">Streamlit</span><span class="mini-tag">Docker</span><span class="mini-tag">Traefik</span></div>
+          <a class="card-link" href="https://github.com/davidt-design" target="_blank" rel="noopener" title="Mon GitHub">Voir le code <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+        </div>
+      </div>
+
+      <div class="card proj-card reveal">
+        <div class="proj-visual"><svg viewBox="0 0 330 150" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Baie réseau"><g fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="64" y="24" width="122" height="104" rx="8"/><rect x="76" y="36" width="98" height="20" rx="4"/><g fill="#fff" stroke="none"><rect x="83" y="43" width="6" height="6" rx="1"/><rect x="94" y="43" width="6" height="6" rx="1"/><rect x="105" y="43" width="6" height="6" rx="1"/><rect x="116" y="43" width="6" height="6" rx="1"/><rect x="127" y="43" width="6" height="6" rx="1"/><rect x="138" y="43" width="6" height="6" rx="1"/></g><rect x="76" y="64" width="98" height="16" rx="4" opacity=".8"/><rect x="76" y="88" width="98" height="28" rx="4"/><rect x="85" y="96" width="18" height="12" rx="2"/><line x1="104" y1="99" x2="104" y2="105"/><circle cx="150" cy="102" r="3" fill="#86efac" stroke="none"/><g transform="translate(210,60)"><rect x="0" y="12" width="48" height="28" rx="4"/><rect x="9" y="0" width="30" height="14" rx="2" opacity=".7"/><rect x="9" y="33" width="30" height="15" rx="2" fill="rgba(255,255,255,.16)"/><circle cx="40" cy="20" r="2.4" fill="#86efac" stroke="none"/></g></g></svg><span class="ap">Stage</span></div>
+        <div class="proj-body">
+          <h3>Infrastructure réseau physique</h3>
+          <p>Mise en place d'une baie de brassage : installation d'un switch et d'un onduleur (avec remplacement de batterie), raccordement et configuration d'imprimantes réseau.</p>
+          <div class="tag-row"><span class="mini-tag">Câblage</span><span class="mini-tag">Switch</span><span class="mini-tag">Onduleur</span></div>
+          <a class="card-link" href="https://docs.google.com/document/d/1zeKVR0n30oMkXavb9L-XjBunnykatomQiZXr_g5_FBQ/edit#heading=h.y8vl5oldflnr" target="_blank" rel="noopener">Détails <svg class="ic" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ======================= VEILLE ======================= -->
+<section id="veille" class="section bg-alt">
+  <div class="wrap">
+    <p class="eyebrow">Veille technologique</p>
+    <h2 class="sec-title">Rester à jour</h2>
+    <p class="sec-sub">Mon sujet de veille et la façon dont je me tiens informé.</p>
+
+    <div class="veille-lead reveal">
+      <strong>Supervision &amp; observabilité des infrastructures.</strong> En lien direct avec mon stage, je suis les évolutions autour de la supervision (Zabbix, SNMP) et, plus largement, de l'auto-hébergement et de la conteneurisation — comment garder un système visible, alerté et disponible.
+    </div>
+
+    <div class="grid-3">
+      <div class="card info-card reveal">
+        <span class="chip-top"><svg class="ic" aria-hidden="true"><use href="#i-circle-help"></use></svg> Le sujet</span>
+        <h3>Pourquoi la supervision ?</h3>
+        <p>Superviser, c'est détecter un problème avant l'utilisateur. Pendant mon stage, j'ai monté une solution Zabbix : ça m'a donné envie d'approfondir les métriques, les seuils d'alerte et l'observabilité en général.</p>
+      </div>
+      <div class="card info-card reveal">
+        <span class="chip-top"><svg class="ic" aria-hidden="true"><use href="#i-book-open"></use></svg> Mes sources</span>
+        <h3>Comment je m'informe</h3>
+        <p>Documentation officielle, articles techniques et communautés spécialisées.</p>
+        <div class="sources">
+          <a class="mini-tag" href="https://www.zabbix.com/documentation/current/" target="_blank" rel="noopener">Doc Zabbix</a>
+          <a class="mini-tag" href="https://blog.zabbix.com/" target="_blank" rel="noopener">Blog Zabbix</a>
+          <a class="mini-tag" href="https://www.it-connect.fr/" target="_blank" rel="noopener">IT-Connect</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= CONTACT ======================= -->
+<section id="contact" class="section">
+  <div class="wrap">
+    <p class="eyebrow">Contact</p>
+    <h2 class="sec-title">Restons en contact</h2>
+    <p class="sec-sub">Je recherche un <b>stage en administration systèmes &amp; réseaux</b> pour la période du 11 janvier au 19 février 2027.</p>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <span class="k"><svg class="ic" aria-hidden="true"><use href="#i-mail"></use></svg>Email</span>
+        <a class="v" href="mailto:theodavid49300@gmail.com">theodavid49300@gmail.com</a>
+      </div>
+      <div class="contact-card">
+        <span class="k"><svg class="ic" aria-hidden="true"><use href="#i-phone-call"></use></svg>Téléphone</span>
+        <a class="v" href="tel:+33789654405">07 89 65 44 05</a>
+      </div>
+      <div class="contact-card">
+        <span class="k"><svg class="ic" aria-hidden="true"><use href="#i-map-pin"></use></svg>Localisation</span>
+        <span class="v">Trémentines (49), Pays de la Loire</span>
+      </div>
+      <div class="contact-card">
+        <span class="k"><svg class="ic" aria-hidden="true"><use href="#i-file-down"></use></svg>CV</span>
+        <a class="v" href="cv-theo-david.pdf" download>Télécharger mon CV</a>
+      </div>
+      <div class="contact-card">
+        <span class="k"><svg class="ic" aria-hidden="true"><use href="#i-network"></use></svg>Réseaux</span>
+        <div class="contact-social">
+          <a href="https://www.linkedin.com/in/th%C3%A9o-david-7079433b2" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg class="ic" aria-hidden="true"><use href="#i-linkedin"></use></svg></a>
+          <a href="https://github.com/davidt-design" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg class="ic" aria-hidden="true"><use href="#i-github"></use></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= FOOTER ======================= -->
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <div class="name">Théo DAVID</div>
+        <div class="tag">Étudiant BTS SIO SISR — administration des systèmes, réseaux &amp; supervision.</div>
+        <div class="foot-social">
+          <a href="https://www.linkedin.com/in/th%C3%A9o-david-7079433b2" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ic" aria-hidden="true"><use href="#i-linkedin"></use></svg></a>
+          <a href="https://github.com/davidt-design" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ic" aria-hidden="true"><use href="#i-github"></use></svg></a>
+          <a href="mailto:theodavid49300@gmail.com" aria-label="Email"><svg class="ic" aria-hidden="true"><use href="#i-mail"></use></svg></a>
+        </div>
+      </div>
+      <div class="foot-links">
+        <a href="#accueil">Accueil</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#veille">Veille</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+    <div class="copyright">© 2026 Théo DAVID — Portfolio BTS SIO SISR.</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // ---- Thème clair/sombre (persistant sur ton site hébergé) ----
+  var root = document.documentElement, btn = document.getElementById('themeBtn');
+  function icon(t){ btn.innerHTML = t === 'dark' ? '<svg class="ic" aria-hidden="true"><use href="#i-sun"></use></svg>' : '<svg class="ic" aria-hidden="true"><use href="#i-moon"></use></svg>'; }
+  var saved = null;
+  try { saved = localStorage.getItem('theme'); } catch(e){}
+  if(!saved){ saved = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light'; }
+  root.setAttribute('data-theme', saved); icon(saved);
+  btn.addEventListener('click', function(){
+    var t = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', t); icon(t);
+    try { localStorage.setItem('theme', t); } catch(e){}
+  });
+
+  // ---- Menu mobile ----
+  var menuBtn = document.getElementById('menuBtn'), links = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){ links.classList.toggle('open'); });
+  links.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ links.classList.remove('open'); }); });
+
+  // ---- Nav active au scroll ----
+  var secs = Array.prototype.slice.call(document.querySelectorAll('section[id]'));
+  var navA = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  function onScroll(){
+    var y = window.scrollY + 90, cur = '';
+    secs.forEach(function(s){ if(s.offsetTop <= y) cur = s.id; });
+    navA.forEach(function(a){ a.classList.toggle('active', a.getAttribute('href') === '#' + cur); });
+  }
+  window.addEventListener('scroll', onScroll); onScroll();
+
+  // ---- Révélation au scroll ----
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, { threshold:.12 });
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
